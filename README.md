@@ -10,7 +10,6 @@ Hi there 👋 - Benoit "badetitou" Verhaeghe
 </p>
 
 <p align='center'>
-  I work on <b>software migration tools</b> and <b>testing</b> at <a href="https://europe.naverlabs.com">NAVER LABS Europe</a> (France), mostly in <b>Pharo / Smalltalk</b>, and increasingly in TypeScript and Rust.<br/>
   More about my research and projects on <a href="https://badetitou.fr">badetitou.fr</a>.
 </p>
 
